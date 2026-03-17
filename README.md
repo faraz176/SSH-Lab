@@ -37,13 +37,13 @@ The following items are confirmed from this lab history and the topology image i
 
 ### 3.1 Physical Lab Photo
 
-![Physical lab layout](images/physical-lab.jpg)
+![Physical lab layout](ssh-lab-doc/images/physical-lab.jpg)
 
 **Figure 1.** Physical view of the SSH lab hardware stack.
 
 ### 3.2 Logical Topology
 
-![Logical SSH topology](images/logical-topology.png)
+![Logical SSH topology](ssh-lab-doc/images/logical-topology.png)
 
 **Figure 2.** Logical topology and management addressing plan for the SSH lab.
 
